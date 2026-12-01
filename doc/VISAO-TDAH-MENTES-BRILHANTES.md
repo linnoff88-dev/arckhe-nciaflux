@@ -475,5 +475,5 @@ CEREBRO NEUROTYPICO          CEREBRO TDAH
 
 ---
 
-*Documento criado para discussao e evolucao do NCIAFlux/MentesBrilhantes*
+*Documento criado para discussao e evolucao do arckhe-nciaflux/MentesBrilhantes*
 *Versao 1.0 - Janeiro 2026*

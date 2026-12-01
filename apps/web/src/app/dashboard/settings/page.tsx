@@ -156,7 +156,7 @@ export default function SettingsPage() {
     const icsLines = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//NCIAFlux//MentesBrilhantes//PT',
+      'PRODID:-//arckhe-NCIAFlux//MentesBrilhantes//PT',
       ...events.flatMap((e: { id: string; title: string; date: string; startTime?: string; endTime?: string; description?: string }) => [
         'BEGIN:VEVENT',
         `UID:${e.id}@nciaflux`,

@@ -9,7 +9,7 @@ O NCIAFlux (NeuroFluxo) e um aplicativo de suporte para TDAH com arquitetura **m
 ## Estrutura Geral
 
 ```
-NCIAFlux/
+arckhe-nciaflux/
 ├── apps/
 │   ├── web/          # Aplicacao Web (Next.js 14)
 │   └── mobile/       # Aplicacao Mobile (React Native + Expo)
