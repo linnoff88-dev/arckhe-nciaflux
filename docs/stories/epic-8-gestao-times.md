@@ -11,7 +11,7 @@
 ## Fase 1: Estrutura de Times
 - [8.1 Criaçêo e Gestêo de Times](./8.1-criacao-times.md)
 - [8.2 Sistema de Roles (Admin/Gestor/Membro)](./8.2-sistema-roles.md)
-- [8.3 Convites e Onboarding de Membros](./8.3-convites-membros.md)
+- [8.3 Convites e Onboarding de Membros](https://linnoff88-dev.github.io/arckhe-nciaflux/)
 
 ## Fase 2: Dashboard do Gestor
 - [8.4 Dashboard do Gestor](./8.4-dashboard-gestor.md)
@@ -20,7 +20,7 @@
 
 ## Fase 3: Gamificaçêo Avançada
 - [8.7 Desafios de Time](./8.7-desafios-time.md)
-- [8.8 Rankings Amigáveis](./8.8-rankings.md)
+- [8.8 Rankings Amigáveis](https://linnoff88-dev.github.io/arckhe-nciaflux/)
 - [8.9 Conquistas Colaborativas](./8.9-conquistas-colaborativas.md)
 
 **Definition of Done do Epic:**

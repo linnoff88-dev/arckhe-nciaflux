@@ -8,7 +8,7 @@
 
 Sistema de organização pessoal baseado em neurociência para pessoas com TDAH.
 
-[![Version](https://img.shields.io/badge/Version-1.3-purple)](https://github.com/linnoff88-dev/NCIAFlux)
+[![Version](https://img.shields.io/badge/Version-1.3-purple)](https://github.com/linnoff88-dev/arckhe-nciaflux)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
@@ -385,7 +385,7 @@ nciaflux_reviews       // Revisões semanais
 
 ```bash
 # Clonar repositório
-git clone https://github.com/linnoff88-dev/NCIAFlux.git
+git clone https://github.com/linnoff88-dev/arckhe-nciaflux.git
 cd NCIAFlux
 
 # Instalar pnpm (se necessário)

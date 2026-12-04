@@ -7,10 +7,10 @@
 **Dependências:** Epic 1-4
 
 **Stories:**
-- [5.1 Biblioteca de Relatórios](./5.1-biblioteca-relatorios.md)
-- [5.2 Chat por Voz](./5.2-chat-voz.md)
-- [5.3 Sistema de Conteúdo Educativo](./5.3-conteudo-educativo.md)
-- [5.4 Comunidade e Times](./5.4-comunidade.md)
+- [5.1 Biblioteca de Relatórios](https://linnoff88-dev.github.io/arckhe-nciaflux/)
+- [5.2 Chat por Voz](https://linnoff88-dev.github.io/arckhe-nciaflux/)
+- [5.3 Sistema de Conteúdo Educativo](https://linnoff88-dev.github.io/arckhe-nciaflux/)
+- [5.4 Comunidade e Times](https://linnoff88-dev.github.io/arckhe-nciaflux/)
 
 **Definition of Done do Epic:**
 - [ ] Relatórios avançados acessíveis
