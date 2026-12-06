@@ -10,8 +10,8 @@
 - [2.1 Estrutura de Planos e Feature Flags](./2.1-estrutura-planos.md)
 - [2.2 Geraçêo de Plano Diário](./2.2-geracao-plano.md)
 - [2.3 Painel Principal (Dashboard)](./2.3-painel-dashboard.md)
-- [2.4 Sistema de Rotinas Condicionais](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [2.5 Técnicas Adaptativas](https://linnoff88-dev.github.io/arckhe-nciaflux/)
+- [2.4 Sistema de Rotinas Condicionais](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [2.5 Técnicas Adaptativas](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
 
 **Definition of Done do Epic:**
 - [ ] Dashboard carrega em < 1 segundo

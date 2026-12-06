@@ -7,9 +7,9 @@
 **Dependências:** Epic 1, Epic 2, Epic 3
 
 **Stories:**
-- [4.1 Sistema de Micro-Recompensas](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [4.2 Celebrações de Progresso](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [4.3 Widgets de 1-Toque](https://linnoff88-dev.github.io/arckhe-nciaflux/)
+- [4.1 Sistema de Micro-Recompensas](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [4.2 Celebrações de Progresso](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [4.3 Widgets de 1-Toque](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
 - [4.4 Modo Crise](./4.4-modo-crise.md)
 
 **Definition of Done do Epic:**

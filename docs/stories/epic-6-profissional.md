@@ -7,9 +7,9 @@
 **Dependências:** Epic 1-5
 
 **Stories:**
-- [6.1 Vinculaçêo com Profissional](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [6.2 Dashboard do Profissional](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [6.3 Relatórios para Profissional](https://linnoff88-dev.github.io/arckhe-nciaflux/)
+- [6.1 Vinculaçêo com Profissional](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [6.2 Dashboard do Profissional](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [6.3 Relatórios para Profissional](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
 
 **Definition of Done do Epic:**
 - [ ] Paciente pode vincular terapeuta

@@ -8,10 +8,10 @@
 
 **Stories:**
 - [3.1 Chat de Acompanhamento (Texto)](./3.1-chat-acompanhamento.md)
-- [3.2 Sistema de Check-ins](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [3.3 Sistema de Notificações Básico](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [3.4 Configurações de Notificações](https://linnoff88-dev.github.io/arckhe-nciaflux/)
-- [3.5 Motor de Adaptaçêo do Perfil](https://linnoff88-dev.github.io/arckhe-nciaflux/)
+- [3.2 Sistema de Check-ins](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [3.3 Sistema de Notificações Básico](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [3.4 Configurações de Notificações](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
+- [3.5 Motor de Adaptaçêo do Perfil](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/)
 
 **Definition of Done do Epic:**
 - [ ] Chat funcional com quick replies

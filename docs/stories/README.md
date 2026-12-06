@@ -101,9 +101,9 @@ Este diretório contém as stories detalhadas do projeto NCIAFlux, organizadas p
 | 7.7 | [Relatório Pessoal](./7.7-relatorio-pessoal.md) | P1 | ✅ Done |
 | 7.8 | [Liberaçêo Progressiva](./7.8-liberacao-progressiva.md) | P1 | ✅ Done |
 | 7.9 | [Gamificaçêo Básica](./7.9-gamificacao-basica.md) | P1 | ✅ Done |
-| 7.10 | [Sistema de XP e Níveis](https://linnoff88-dev.github.io/arckhe-nciaflux/) | P2 | ✅ Done |
+| 7.10 | [Sistema de XP e Níveis](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/) | P2 | ✅ Done |
 | 7.11 | [Conquistas e Streaks](./7.11-conquistas-streaks.md) | P2 | ✅ Done |
-| 7.12 | [Chat 1:1](https://linnoff88-dev.github.io/arckhe-nciaflux/) | P2 | ✅ Done |
+| 7.12 | [Chat 1:1](https://linnoff88-dev.github.io/arckhe-nciaflux/guia/) | P2 | ✅ Done |
 | 7.13 | [Chat em Grupo](./7.13-chat-grupo.md) | P2 | ✅ Done |
 
 ---
